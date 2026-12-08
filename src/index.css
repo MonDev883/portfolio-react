@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink:    #14181f;
+  --color-paper:  #fbfaf7;
+  --color-rule:   #0000ff;
+  --color-muted:  #6b7280;
+  --color-orange: #f97316;
+  --color-error:  #dc2626;
+}
+
+body     { font-family: "Public Sans", sans-serif; }
+.display { font-family: "Bricolage Grotesque", sans-serif; }
+.mono    { font-family: "JetBrains Mono", monospace; }
+
+/* Perforated edge — the record-card motif */
+.perf {
+  background-image: radial-gradient(circle at 3px 50%, #fbfaf7 3px, transparent 3.5px);
+  background-size: 12px 12px;
+  background-repeat: repeat-x;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.panel-enter { animation: rise .35s cubic-bezier(.2,.6,.2,1); }
+
+@media (prefers-reduced-motion: reduce) {
+  .panel-enter { animation: none; }
+}
