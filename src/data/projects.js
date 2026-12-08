@@ -40,7 +40,7 @@ export const projects = [
       "Implemented advanced category filtering and dynamic search for streamlined inventory management", 
     ],
     tech: ["React", "Node", "Express", "MongoDB", "Tailwind CSS"],
-    repo: "https://github.com/MonDev883/renew-admin-app",
+    repo: "https://github.com/MonDev883/renew-placenta-app",
     demo: "",
     demoLabel: "Live demo",
     note: "Private internal system.",
