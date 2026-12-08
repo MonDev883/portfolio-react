@@ -1,8 +1,8 @@
 import { useState, useEffect } from "react";
 
 const EMAILJS_PUBLIC_KEY = "7sNkqzyXvg8ofg2bX";
-const EMAILJS_SERVICE    = "service_6d64t5a";
-const EMAILJS_TEMPLATE   = "template_jw74jmj";
+const EMAILJS_SERVICE = "service_6d64t5a";
+const EMAILJS_TEMPLATE = "template_jw74jmj";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -50,7 +50,7 @@ export default function Contact() {
 
     if (!validate()) {
       // UX FIX: Triggers your nice UI banner instead of a browser alert()
-      setShowSummary(true); 
+      setShowSummary(true);
       return;
     }
 
@@ -63,9 +63,9 @@ export default function Contact() {
 
     try {
       await window.emailjs.send(EMAILJS_SERVICE, EMAILJS_TEMPLATE, {
-        from_name:  form.name.trim(),
+        from_name: form.name.trim(),
         from_email: form.email.trim(),
-        message:    form.message.trim(),
+        message: form.message.trim(),
       });
 
       setResult({ ok: true, text: "Message sent. I'll get back to you shortly." });
@@ -95,9 +95,11 @@ export default function Contact() {
         Usually reply within a day
       </p>
 
-      <p className="mt-6 text-base text-slate-600 max-w-xl font-medium leading-relaxed">
-        Hiring, freelance, or just want to point out something I got wrong in the
-        code — all welcome.
+      <p className="text-slate-600">
+        <span className="text-[#0038A8] font-bold">Hiring</span>,{' '}
+        <span className="text-[#0038A8] font-bold">freelance</span>,
+        or just want to point out something I got wrong in the code —{' '}
+        <span className="text-[#0038A8] font-bold">all welcome</span>.
       </p>
 
       <form onSubmit={handleSubmit} className="mt-8 max-w-xl space-y-6" noValidate>
@@ -169,9 +171,8 @@ export default function Contact() {
             onChange={e => update("message", e.target.value)}
           />
           <small
-            className={`text-xs font-bold mt-1.5 block ${
-              errors.message ? "text-red-600" : "text-slate-400"
-            }`}
+            className={`text-xs font-bold mt-1.5 block ${errors.message ? "text-red-600" : "text-slate-400"
+              }`}
           >
             {errors.message || "Add a message"}
           </small>
