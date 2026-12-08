@@ -82,7 +82,7 @@ export default function Contact() {
 
   // UPGRADED: Modern rounded inputs with focus rings
   const fieldClass =
-    "w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3.5 text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0B2C6B] focus:bg-white transition-all shadow-sm";
+    "w-full bg-slate-50 border border-[#0038A8]/20 rounded-xl px-4 py-3.5 text-sm font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0038A8] focus:bg-white transition-all shadow-sm";
   const labelClass =
     "block text-[11px] font-black text-slate-500 uppercase tracking-widest mb-2";
 
@@ -91,7 +91,7 @@ export default function Contact() {
       <h2 className="text-3xl 2xl:text-4xl font-black text-slate-900 tracking-tight">
         Get in touch
       </h2>
-      <p className="text-[11px] tracking-[0.15em] uppercase text-[#0B2C6B] font-bold mt-2">
+      <p className="text-[11px] tracking-[0.15em] uppercase text-[#0038A8] font-bold mt-2">
         Usually reply within a day
       </p>
 
@@ -180,7 +180,7 @@ export default function Contact() {
         <button
           type="submit"
           disabled={sending}
-          className="w-full bg-[#0B2C6B] hover:bg-blue-900 text-white py-4 rounded-xl text-sm font-bold tracking-wide transition-all shadow-md disabled:bg-slate-300 disabled:cursor-not-allowed border-0"
+          className="w-full bg-[#0038A8] hover:bg-blue-900 text-white py-4 rounded-xl text-sm font-bold tracking-wide transition-all shadow-md disabled:bg-slate-300 disabled:cursor-not-allowed border-0"
         >
           {sending ? "Sending…" : "Send message"}
         </button>

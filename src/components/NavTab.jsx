@@ -7,14 +7,14 @@ export default function NavTab({ tab, isActive, isLast, onSelect }) {
         onClick={() => onSelect(tab.id)}
         // Added 'group' here so the icon and text can react together on hover
         className={`w-full flex items-center gap-4 text-left transition-all duration-200 group ${
-          isLast ? "" : "border-b border-slate-200"
+          isLast ? "" : "border-b border-[#0038A8]/20"
         } ${isActive ? "bg-white" : "bg-white hover:bg-slate-50"}`}
       >
         <span
           className={`w-12 h-12 grid place-items-center shrink-0 transition-colors duration-200 ${
             isActive
-              ? "bg-[#0B2C6B] text-white"
-              : "bg-slate-50 text-slate-400 group-hover:bg-blue-50 group-hover:text-[#0B2C6B]"
+              ? "bg-[#0038A8] text-white"
+              : "bg-slate-50 text-slate-400 group-hover:bg-blue-50 group-hover:text-[#0038A8]"
           }`}
         >
           <svg
@@ -34,8 +34,8 @@ export default function NavTab({ tab, isActive, isLast, onSelect }) {
         <span
           className={`text-sm transition-colors duration-200 ${
             isActive
-              ? "text-[#0B2C6B] font-black tracking-wide"
-              : "text-slate-500 font-semibold group-hover:text-[#0B2C6B]"
+              ? "text-[#0038A8] font-black tracking-wide"
+              : "text-slate-500 font-semibold group-hover:text-[#0038A8]"
           }`}
         >
           {tab.label}

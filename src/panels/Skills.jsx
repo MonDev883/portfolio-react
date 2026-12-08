@@ -29,7 +29,7 @@ export default function Skills() {
   return (
     <section className="animate-in fade-in duration-500">
       <h2 className="text-3xl 2xl:text-4xl font-black text-slate-900 tracking-tight">Skills</h2>
-      <p className="text-[11px] tracking-[0.15em] uppercase text-[#0B2C6B] font-bold mt-2">
+      <p className="text-[11px] tracking-[0.15em] uppercase text-[#0038A8] font-bold mt-2">
         What I've actually shipped with
       </p>
 
@@ -43,14 +43,14 @@ export default function Skills() {
               {group.items.map(item => (
                 <span
                   key={item}
-                  className="bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-sm font-bold text-slate-700 shadow-sm hover:border-[#0B2C6B] hover:text-[#0B2C6B] hover:shadow-md transition-all cursor-default select-none"
+                  className="bg-white border border-[#0038A8]/20 rounded-xl px-4 py-2.5 text-sm font-bold text-slate-700 shadow-sm hover:border-[#0038A8] hover:text-[#0038A8] hover:shadow-md transition-all cursor-default select-none"
                 >
                   {item}
                 </span>
               ))}
             </div>
             {group.note && (
-              <div className="mt-4 flex items-start gap-3 bg-slate-50 border border-slate-200 rounded-xl p-4 max-w-2xl">
+              <div className="mt-4 flex items-start gap-3 bg-slate-50 border border-[#0038A8]/20 rounded-xl p-4 max-w-2xl">
                 <span className="text-lg leading-none shrink-0">💼</span>
                 <p className="text-sm text-slate-600 font-medium leading-relaxed m-0">
                   {group.note}
@@ -61,7 +61,7 @@ export default function Skills() {
         ))}
 
         {/* Currently Learning Section */}
-        <div className="pt-10 border-t border-slate-200">
+        <div className="pt-10 border-t border-[#0038A8]/20">
           <p className="text-[11px] font-black tracking-[0.2em] uppercase text-slate-400 mb-4">
             Currently learning
           </p>

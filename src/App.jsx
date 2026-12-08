@@ -99,10 +99,10 @@ function App() {
           </div>
 
           {/* UPGRADED: Added shadow-sm and clean borders to the main content window */}
-          <main className="bg-white border border-slate-200 rounded-2xl overflow-hidden min-h-[640px] shadow-sm flex flex-col">
-            <div className="border-b border-slate-200 bg-slate-50/50">
+          <main className="bg-white border border-[#0038A8]/20 rounded-2xl overflow-hidden min-h-[640px] shadow-sm flex flex-col">
+            <div className="border-b border-[#0038A8]/20 bg-slate-50/50">
               {/* UPGRADED: The active tab label now uses your #0B2C6B brand color */}
-              <span className="inline-block bg-[#0B2C6B] text-white text-[11px] font-black tracking-[0.2em] uppercase px-8 py-4 shadow-sm">
+              <span className="inline-block bg-[#0038A8] text-white text-[11px] font-black tracking-[0.2em] uppercase px-8 py-4 shadow-sm">
                 {activeLabel}
               </span>
             </div>

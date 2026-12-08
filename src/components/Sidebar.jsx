@@ -4,7 +4,7 @@ import NavTab from "./NavTab";
 export default function Sidebar({ active, onSelect }) {
   return (
     <aside className="lg:sticky lg:top-8 lg:self-start">
-      <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+      <div className="bg-white border border-[#0038A8]/20 rounded-2xl overflow-hidden shadow-sm">
 
         {/* Identity */}
         <div className="p-8 pb-6 text-center">
@@ -29,7 +29,7 @@ export default function Sidebar({ active, onSelect }) {
           </h1>
           
           {/* Upgraded Professional Title */}
-          <p className="text-[11px] tracking-[0.15em] uppercase text-[#0B2C6B] font-bold mt-2">
+          <p className="text-[11px] tracking-[0.15em] uppercase text-[#0038A8] font-bold mt-2">
             Full-Stack MERN Developer
           </p>
           
@@ -39,7 +39,7 @@ export default function Sidebar({ active, onSelect }) {
         </div>
 
         {/* Nav */}
-        <nav className="border-t border-slate-200" aria-label="Sections">
+        <nav className="border-t border-[#0038A8]/20" aria-label="Sections">
           <ul role="tablist">
             {TABS.map((tab, i) => (
               <NavTab
@@ -58,7 +58,7 @@ export default function Sidebar({ active, onSelect }) {
         href="https://github.com/MonDev883"
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-5 block text-center text-xs font-bold tracking-widest text-slate-400 hover:text-[#0B2C6B] transition-colors"
+        className="mt-5 block text-center text-xs font-bold tracking-widest text-slate-400 hover:text-[#0038A8] transition-colors"
       >
         github.com/MonDev883 ↗
       </a>

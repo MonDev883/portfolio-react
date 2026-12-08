@@ -7,7 +7,7 @@ export default function Work() {
       <h2 className="text-3xl 2xl:text-4xl font-black text-slate-900 tracking-tight">
         Selected work
       </h2>
-      <p className="text-[11px] tracking-[0.15em] uppercase text-[#0B2C6B] font-bold mt-2">
+      <p className="text-[11px] tracking-[0.15em] uppercase text-[#0038A8] font-bold mt-2">
         {projects.length} deployed projects
       </p>
 

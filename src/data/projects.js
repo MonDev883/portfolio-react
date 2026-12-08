@@ -8,7 +8,7 @@ export const projects = [
     status: "Live",
     title: "Barangay 532 Management System",
     subtitle: "Local government · Public portal & admin dashboard",
-    image: "/brgy-1.png", // Make sure your screenshot is named this in your public folder
+    image: "images/brgy-1.png", // Make sure your screenshot is named this in your public folder
     imageAlt: "Barangay 532 public assistance portal and administrative dashboard",
     summary:
       "A complete digital transformation for Barangay 532. The system handles public document requests, medical/financial assistance scheduling, and blotter records with a mobile-first public portal and a secure role-based administrative dashboard.",
@@ -30,13 +30,14 @@ export const projects = [
     status: "Live",
     title: "E-Commerce Admin Portal",
     subtitle: "Refreshed & Renewed · Inventory & Orders",
-    image: "/images/renew-admin.png", // Add a screenshot for this one too if you have it!
+    image: "/images/renew-admin.png", 
     imageAlt: "E-commerce administrative dashboard for herbal beauty products",
     summary:
       "A full-stack inventory and order management system built for an herbal beauty products business to streamline their online operations.",
     points: [
       "Developed secure product ordering workflows and image upload handling via Cloudinary",
-      "Implemented advanced category filtering, dynamic search, and automated CSV order exports for streamlined accounting",
+      // Removed the CSV claim and focused purely on the filtering and search you have already shipped
+      "Implemented advanced category filtering and dynamic search for streamlined inventory management", 
     ],
     tech: ["React", "Node", "Express", "MongoDB", "Tailwind CSS"],
     repo: "https://github.com/MonDev883/renew-admin-server",

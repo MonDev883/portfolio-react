@@ -45,10 +45,10 @@ function Entry({ item, isLast }) {
         <div className="absolute top-2 left-[5px] bottom-[-8px] w-[2px] bg-slate-200 rounded-full"></div>
       )}
       {/* Timeline Dot */}
-      <div className="absolute top-1.5 left-0 w-[12px] h-[12px] rounded-full bg-white border-[3px] border-[#0B2C6B] shadow-sm"></div>
+      <div className="absolute top-1.5 left-0 w-[12px] h-[12px] rounded-full bg-white border-[3px] border-[#0038A8] shadow-sm"></div>
 
       <p className="font-black text-slate-900 text-base">{item.title}</p>
-      <p className="text-[11px] font-bold uppercase tracking-wider text-[#0B2C6B] mt-1">{item.meta}</p>
+      <p className="text-[11px] font-bold uppercase tracking-wider text-[#0038A8] mt-1">{item.meta}</p>
       {item.text && (
         <p className="text-sm text-slate-600 mt-2.5 leading-relaxed font-medium">{item.text}</p>
       )}
@@ -73,7 +73,7 @@ export default function Resume() {
   return (
     <section className="animate-in fade-in duration-500">
       <h2 className="text-3xl 2xl:text-4xl font-black text-slate-900 tracking-tight">Resume</h2>
-      <p className="text-[11px] tracking-[0.15em] uppercase text-[#0B2C6B] font-bold mt-2">
+      <p className="text-[11px] tracking-[0.15em] uppercase text-[#0038A8] font-bold mt-2">
         Junior Web Developer · IT Staff
       </p>
 
@@ -81,7 +81,7 @@ export default function Resume() {
       <a
         href="/Raymond-Mancera-CV.pdf"
         download
-        className="mt-6 inline-flex items-center gap-2.5 bg-[#0B2C6B] text-white px-6 py-3.5 rounded-full text-sm font-bold tracking-wide hover:bg-blue-900 hover:shadow-md transition-all border-0"
+        className="mt-6 inline-flex items-center gap-2.5 bg-[#0038A8] text-white px-6 py-3.5 rounded-full text-sm font-bold tracking-wide hover:bg-blue-900 hover:shadow-md transition-all border-0"
       >
         Download CV (PDF)
         <span aria-hidden="true" className="text-lg leading-none">↓</span>
@@ -93,8 +93,8 @@ export default function Resume() {
         <Group label="Education" items={EDUCATION} />
 
         {/* UPGRADED: "How I work" moved into a professional UI card */}
-        <div className="mt-10 bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
-          <p className="text-[11px] font-black tracking-[0.2em] uppercase text-[#0B2C6B] mb-5">
+        <div className="mt-10 bg-slate-50 border border-[#0038A8]/20 rounded-2xl p-6 sm:p-8 shadow-sm">
+          <p className="text-[11px] font-black tracking-[0.2em] uppercase text-[#0038A8] mb-5">
             How I work
           </p>
           <ul className="space-y-3.5 text-sm text-slate-700 font-medium">
@@ -104,7 +104,7 @@ export default function Resume() {
               "I have built these systems solo from the ground up, and I am looking for a team where I can contribute immediately while learning from senior engineers.",
             ].map((point, i) => (
               <li key={i} className="flex gap-3.5 items-start">
-                <span className="text-[#0B2C6B] shrink-0 font-bold mt-0.5">→</span>
+                <span className="text-[#0038A8] shrink-0 font-bold mt-0.5">→</span>
                 <span className="leading-relaxed">{point}</span>
               </li>
             ))}
