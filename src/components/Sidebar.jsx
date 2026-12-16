@@ -34,7 +34,7 @@ export default function Sidebar({ active, onSelect }) {
           </p>
           
           <p className="text-[11px] text-slate-500 mt-1 font-medium tracking-wide">
-            Navotas City, PH
+            Albay, Bicol, PH
           </p>
         </div>
 
