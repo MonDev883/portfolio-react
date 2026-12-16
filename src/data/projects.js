@@ -1,49 +1,28 @@
 // Every project lives here as data rather than as markup.
-// Adding a fourth means adding an object, not copying eighty lines of JSX.
+// Adding another project means adding an object, not copying JSX.
 
 export const projects = [
   {
-    id: "brgy-532",
-    ref: "B532-2026 · GOV",
-    status: "Live",
-    title: "Barangay 532 Management System",
-    subtitle: "Local government · Public portal & admin dashboard",
-    image: "images/brgy-1.png", // Make sure your screenshot is named this in your public folder
-    imageAlt: "Barangay 532 public assistance portal and administrative dashboard",
-    summary:
-      "A complete digital transformation for Barangay 532. The system handles public document requests, medical/financial assistance scheduling, and blotter records with a mobile-first public portal and a secure role-based administrative dashboard.",
-    points: [
-      "Engineered a custom HTML5 Canvas feature to generate and download appointment slips, successfully bypassing strict download restrictions in in-app browsers like Facebook Messenger",
-      "Implemented a comprehensive Admin & Secretary dashboard to track, approve, and manage resident requests in real-time",
-      "Built a secure resident verification system to prevent duplicate assistance applications",
-    ],
-    tech: ["React", "Node", "Express", "MongoDB", "Tailwind CSS"],
-    repo: "https://github.com/MonDev883/brgy-532-system",
-    demo: "",
-    demoLabel: "Live demo",
-    note: "Currently in active deployment.",
-  },
-
-  {
     id: "renew-admin",
-    ref: "RA-2026 · E-COMMERCE",
+    ref: "RP-2026 · E-COMMERCE",
     status: "Live",
-    title: "E-Commerce Admin Portal",
-    subtitle: "Refreshed & Renewed · Inventory & Orders",
-    image: "/images/renew-admin.png", 
-    imageAlt: "E-commerce administrative dashboard for herbal beauty products",
+    title: "Renew Placenta Website & Admin CMS",
+    subtitle: "Herbal beauty products · Catalog & role-based admin",
+    image: "/images/renew-admin.png",
+    imageAlt:
+      "Renew Placenta public product catalog and role-based admin dashboard",
     summary:
-      "A full-stack inventory and order management system built for an herbal beauty products business to streamline their online operations.",
+      "A public product catalog and secure admin CMS built for Renew Placenta Herbal Beauty Products. Customers browse products by category with direct Shopee and Lazada links, while authorized staff manage inventory, site content, and customer inquiries.",
     points: [
-      "Developed secure product ordering workflows and image upload handling via Cloudinary",
-      // Removed the CSV claim and focused purely on the filtering and search you have already shipped
-      "Implemented advanced category filtering and dynamic search for streamlined inventory management", 
+      "Secured the admin panel with email-based 2FA OTP verification via Brevo, 8-hour session timeouts, and Owner/Editor/Support role permissions",
+      "Built full product and content management with Cloudinary image uploads, stock toggles, category filtering, and an owner-only activity audit log",
+      "Added a customer inquiry inbox with automatic email notifications and direct reply workflows",
     ],
-    tech: ["React", "Node", "Express", "MongoDB", "Tailwind CSS"],
+    tech: ["React", "Node", "Express", "MongoDB", "Cloudinary"],
     repo: "https://github.com/MonDev883/renew-placenta-app",
-    demo: "",
-    demoLabel: "Live demo",
-    note: "Private internal system.",
+    demo: "https://renew-placenta.vercel.app",
+    demoLabel: "Live site",
+    note: "Live on Vercel & Render — first load may take a moment after inactivity.",
   },
 
   {
@@ -113,5 +92,27 @@ export const projects = [
     demo: "https://mondev883.github.io/Duck-Race-Game-Moises-Salvador-Elementary-School/",
     demoLabel: "Play it",
     note: "Loads instantly — static hosting, no server.",
+  },
+
+  {
+    id: "brgy-532",
+    ref: "B532-2026 · GOV",
+    status: "In Development",
+    title: "Barangay 532 Management System",
+    subtitle: "Local government · Public portal & admin dashboard",
+    image: "/images/brgy-1.png",
+    imageAlt: "Barangay 532 public assistance portal and administrative dashboard",
+    summary:
+      "A complete digital transformation for Barangay 532. The system handles public document requests, medical/financial assistance scheduling, and blotter records with a mobile-first public portal and a secure role-based administrative dashboard.",
+    points: [
+      "Engineered a custom HTML5 Canvas feature to generate and download appointment slips, successfully bypassing strict download restrictions in in-app browsers like Facebook Messenger",
+      "Implemented a comprehensive Admin & Secretary dashboard to track, approve, and manage resident requests in real-time",
+      "Built a secure resident verification system to prevent duplicate assistance applications",
+    ],
+    tech: ["React", "Node", "Express", "MongoDB", "Tailwind CSS"],
+    repo: "https://github.com/MonDev883/brgy-532-system",
+    demo: "",
+    demoLabel: "Live demo",
+    note: "In local development — source code and workflow documentation available on GitHub.",
   },
 ];
